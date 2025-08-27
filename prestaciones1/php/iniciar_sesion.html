@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesion</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/form_regist.css">
+    <link rel="stylesheet" href="../css/iniciar_sesion.css">
+    <link rel="icon" href="../img/icono.png" type="image/x-icon" />
+</head>
+
+<body bgcolor="#a4eea0">
+    <header>
+        <nav class="navegador">
+          <img src="../img/secretariasalud.png" width="250px" alt="Logo Secretaría de Salud" />
+          <h1 class="titulo-barra">Prestaciones</h1>
+          <ul>
+            <li><a href="../index.html">INICIO</a></li>
+            <li><a href="registrar.php">REGISTRARSE</a></li>
+          </ul>
+        </nav>
+      </header>
+    <br>
+    <br>
+    <center>
+
+        <div id="loader">
+            <div class="spinner"></div>
+            <p>Iniciando sesión...</p>
+        </div>
+        <form action="login.php" method="post" class="pe" class="for" id="formulario-login">
+
+            <!-- Dentro del <form> -->
+
+            <h1 style="color: #b393d6;">
+                <center>Inicar Sesion</center>
+            </h1>
+
+            <center>
+
+                <!-- Campo DNI con ícono -->
+                <div style="position: relative; display: inline-block; margin-bottom: 15px;">
+                    <i class="fa fa-id-card"
+                        style="position: absolute; top: 45%; left: -13px; transform: translateY(-50%); color: #555; font-size: 1.2em;"></i>
+                    <input class="box" type="text" name="dni" placeholder="DNI" required style="padding-left: 45px;">
+                </div>
+
+                <br>
+                
+                
+
+                
+                <!-- Campo Nombre -->
+                <div style="position: relative; display: inline-block; margin-bottom: 15px;">
+                    <i class="fa fa-user"
+                        style="position: absolute; top: 50%; left: -10px; transform: translateY(-50%); color: #555; font-size: 1.2em;"></i>
+                    <input class="box" type="text" name="nombre" placeholder="Nombre" required
+                        style="padding-left: 45px;">
+                </div>
+
+                <br>
+
+
+                <!-- Campo Apellido -->
+                <div style="position: relative; display: inline-block; margin-bottom: 15px;">
+                    <i class="fa fa-user"
+                        style="position: absolute; top: 50%; left: -10px; transform: translateY(-50%); color: #555; font-size: 1.2em;"></i>
+                    <input class="box" type="text" name="apellido" placeholder="Apellido" required
+                        style="padding-left: 45px;">
+                </div>
+
+                <br>
+                
+                <!-- Campo Usuario con ícono -->
+                <div style="position: relative; display: inline-block; margin-bottom: 15px;">
+                    <i class="fa fa-user"
+                        style="position: absolute; top: 50%; left: -10px; transform: translateY(-50%); color: #555; font-size: 1.2em;"></i>
+                    <input class="box" type="text" name="usuario" placeholder="Usuario" required
+                        style="padding-left: 45px;">
+                </div>
+
+                <br>
+
+                <!-- Campo Contraseña con íconos -->
+                <div style="position: relative; display: inline-block; margin-bottom: 15px;">
+                    <i class="fa fa-lock"
+                        style="position: absolute; top: 50%; left: -9px; transform: translateY(-50%); color: #555; font-size: 1.2em;"></i>
+                    <input class="box" type="password" name="contrasena" id="contrasena" placeholder="Contraseña"
+                        required style="padding-left: 10px; padding-right: 50px;">
+                    <i id="icono-ojo" class="fa-solid fa-eye" onclick="mostrarContrasena()"
+                        style="position: absolute; top: 45%; right: -9px; transform: translateY(-50%); cursor: pointer; color: #555;"></i>
+                </div>
+
+                <br>
+
+                <input class="btn" type="submit" name="d" value="Iniciar Sesion" style="display: inline-block; width: 170px; height: 49px; padding: 10px 20px;">
+            </center>
+
+            <br>
+
+        </form>
+    </center>
+    <script src="../js/tabla.js"></script>
+    <script>
+        document.getElementById('formulario-login').addEventListener('submit', function (e) {
+            e.preventDefault();
+            document.getElementById('loader').style.display = 'flex';
+            setTimeout(() => {
+                e.target.submit();
+            }, 2000);
+        });
+    </script>
+</body>
+
+</html>
+

@@ -1,0 +1,275 @@
+/* --- GENERAL --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e6e0f8;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- TITULOS --- */
+h3 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.titulo-principal {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 35px;
+    color: #2c2c2c;
+    font-weight: 700;
+}
+
+/* --- TABLA --- */
+.tabla-contenedor {
+    overflow-x: auto;
+    margin-bottom: 40px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 1200px;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 0.9rem;
+}
+
+thead tr:first-child th {
+    background-color: #f49f0a;
+    color: white;
+    padding: 12px 8px;
+    border: 1px solid #d48b00;
+    font-weight: 700;
+}
+
+thead tr:last-child th {
+    background-color: #ffd17f;
+    color: #333;
+    padding: 10px 8px;
+    border: 1px solid #d48b00;
+    font-weight: 600;
+}
+
+tbody td {
+    background-color: #fcfcf7;
+    border: 1px solid #eee;
+    padding: 8px 6px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #f5f5e8;
+}
+
+tbody tr:hover td {
+    background-color: #dceeff;
+    transition: background-color 0.4s ease;
+}
+
+/* --- BUSCADOR --- */
+.buscador {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.buscador label {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.buscador input {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1.5px solid #aaa;
+    outline: none;
+    margin-top: 8px;
+}
+
+.buscador input:focus,
+input.search-input:focus {
+    border-color: #5e4b8b;
+}
+
+/* --- SUGERENCIAS --- */
+.sugerencias {
+    border: 1px solid #87ceeb;
+    max-height: 200px;
+    overflow-y: auto;
+    position: absolute;
+    background: white;
+    width: 300px;
+    margin: 0 auto;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 2px;
+}
+
+.sugerencia {
+    padding: 12px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.sugerencia:last-child {
+    border-bottom: none;
+}
+
+.sugerencia:hover {
+    background-color: #e6f3ff;
+}
+
+
+/* --- BOTONES --- */
+.btn-sort {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    border: none;
+    background-color: #f49f0a;
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+    user-select: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.btn-sort:hover {
+    background-color: #d48b00;
+}
+
+/* --- NAV --- */
+.navegador {
+    background-color: #3fc1e9;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.navegador ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.navegador ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.navegador ul li a:hover {
+    background-color: rgba(0,0,0,0.2);
+}
+
+/* --- OTROS ENLACES --- */
+a {
+    color: #0066cc;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #e4bf94;
+    text-decoration: underline;
+}
+
+/* Caja de texto de localidad */
+.buscador {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.buscador label {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.buscador input {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1.5px solid #aaa;
+  outline: none;
+  margin-top: 8px;
+}
+
+.buscador input:focus {
+  border-color: #5e4b8b;
+}
+
+/* Sugerencias debajo del input */
+.sugerencias {
+  border: 1px solid #87ceeb;
+  max-height: 200px;
+  overflow-y: auto;
+  position: absolute;
+  background: white;
+  width: 300px;
+  z-index: 100;
+  margin-top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.sugerencia {
+  padding: 12px 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.sugerencia .resaltado {
+    color: #6414be;
+    border-radius: 2px;
+    font-weight: bold;
+}
+
+.sugerencia:last-child {
+  border-bottom: none;
+}
+
+.sugerencia:hover {
+  background-color: #e6f3ff;
+}
+
+.box-select {
+    width: 70%;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 2px;
+    border: none;
+    border-left: 40px solid #1a94d6;
+    transition: all .5s ease;
+}
+
+.box-select:hover, .box-select:focus {
+    border-left: 10px solid #0633c7;
+}
